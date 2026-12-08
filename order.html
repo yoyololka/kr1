@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav">
+    <a href="index.html"><img src="images/logo.jpg" height="30" alt="На начальную страницу"></a>
+    <a href="gallery.html"><img src="images/img5.jpg" height="30" alt="Галерея"></a>
+    <a href="index.html">Начальная страница</a> |
+    <a href="about.html">О теме</a> |
+    <a href="gallery.html">Галерея</a> |
+    <a href="table.html">Таблица</a> |
+    <a href="contacts.html">Контакты</a> |
+    <a href="order.html" class="current">Заказ</a> |
+    <a href="dom_read.html">DOM: чтение</a> |
+    <a href="dom_edit.html">DOM: изменение</a> |
+    <a href="task.html">Задача</a> |
+    <a href="index.html#section2">Раздел 2 на главной (закладка)</a> |
+    <a href="https://www.hse.ru" target="_blank">ВШЭ (новое окно)</a>
+</div>
+
+<h1>Заказ товара</h1>
+<form action="https://httpbin.org/post" method="post" target="_blank">
+    <input type="hidden" name="shop_id" value="101">
+    <div>Название товара: <input type="text" name="product_name" value="Клавиатура"></div>
+    <div>Количество: <input type="number" name="quantity" value="1" min="1"></div>
+    <div>Доставка:
+        <input type="radio" name="delivery" value="pickup"> самовывоз
+        <input type="radio" name="delivery" value="courier" checked> курьер
+    </div>
+    <div>Дополнительно:
+        <input type="checkbox" name="gift_wrap" value="yes" checked> подарочная упаковка
+        <input type="checkbox" name="insurance" value="yes"> страховка
+    </div>
+    <div>Дата доставки: <input type="date" name="delivery_date" value="2026-10-25"></div>
+    <div>Пароль для отслеживания: <input type="password" name="order_password" value="123456"></div>
+    <div>
+        <input type="reset" value="Сбросить">
+        <input type="submit" value="Отправить заказ">
+    </div>
+</form>
+</body>
+</html>

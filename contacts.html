@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav">
+    <a href="index.html"><img src="images/logo.jpg" height="30" alt="На начальную страницу"></a>
+    <a href="gallery.html"><img src="images/img5.jpg" height="30" alt="Галерея"></a>
+    <a href="index.html">Начальная страница</a> |
+    <a href="about.html">О теме</a> |
+    <a href="gallery.html">Галерея</a> |
+    <a href="table.html">Таблица</a> |
+    <a href="contacts.html" class="current">Контакты</a> |
+    <a href="order.html">Заказ</a> |
+    <a href="dom_read.html">DOM: чтение</a> |
+    <a href="dom_edit.html">DOM: изменение</a> |
+    <a href="task.html">Задача</a> |
+    <a href="index.html#section2">Раздел 2 на главной (закладка)</a> |
+    <a href="https://www.hse.ru" target="_blank">ВШЭ (новое окно)</a>
+</div>
+
+<h1>Контакты. Отправка личных данных</h1>
+<form action="https://httpbin.org/post" method="post" target="_blank">
+    <input type="hidden" name="form_name" value="contacts">
+    <div>Фамилия: <input type="text" name="last_name" value="Глазырин"></div>
+    <div>Имя: <input type="text" name="first_name" value="Глеб"></div>
+    <div>Группа: <input type="text" name="group" value="ББИ2502"></div>
+    <div>Мобильный телефон: <input type="tel" name="phone" value="+7 900 000-00-00"></div>
+    <div>Электронная почта: <input type="email" name="email" value="gaglazyrin@edu.hse.ru"></div>
+    <div>Дата отправки: <input type="date" name="send_date" id="send_date"></div>
+    <div>
+        <input type="reset" value="Сбросить">
+        <input type="submit" value="Отправить">
+    </div>
+</form>
+<script>
+    document.getElementById("send_date").valueAsDate = new Date();
+</script>
+</body>
+</html>

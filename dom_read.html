@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM_JS. Считываем информацию из DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav">
+    <a href="index.html"><img src="images/logo.jpg" height="30" alt="На начальную страницу"></a>
+    <a href="gallery.html"><img src="images/img5.jpg" height="30" alt="Галерея"></a>
+    <a href="index.html">Начальная страница</a> |
+    <a href="about.html">О теме</a> |
+    <a href="gallery.html">Галерея</a> |
+    <a href="table.html">Таблица</a> |
+    <a href="contacts.html">Контакты</a> |
+    <a href="order.html">Заказ</a> |
+    <a href="dom_read.html" class="current">DOM: чтение</a> |
+    <a href="dom_edit.html">DOM: изменение</a> |
+    <a href="task.html">Задача</a> |
+    <a href="index.html#section2">Раздел 2 на главной (закладка)</a> |
+    <a href="https://www.hse.ru" target="_blank">ВШЭ (новое окно)</a>
+</div>
+
+<div>
+    <h2>Страница 2</h2>
+    <p>Паспорт выдан: <span>ГУ МВД России по г. Москве</span></p>
+    <p>Дата выдачи: <span>12.03.2022</span></p>
+    <p>Фамилия: <span id="surname">Глазырин</span></p>
+    <p>Имя: <span id="name">Глеб</span></p>
+    <p>Отчество: <span>Александрович</span></p>
+    <p>Пол: <span>муж.</span></p>
+    <p>День и месяц рождения: <span>26.02</span></p>
+    <p>Год рождения: <span id="birthYear">2008</span></p>
+    <p>Место рождения: <span>г. Москва</span></p>
+    <h2>Страница 3</h2>
+    <p>Место жительства: <span>г. Москва, ул. Пушкина, д. 1, кв. 1</span></p>
+    <p>Серия и номер: <span>01 23 456789</span></p>
+</div>
+<h2>Скриншот консоли</h2>
+<div>В консоли (F12) выполнены команды:</div>
+<pre>document.getElementsByTagName('p')[2].childNodes[1].innerText   // фамилия
+document.getElementsByTagName('p')[3].childNodes[1].innerText   // имя
+document.getElementsByTagName('p')[7].childNodes[1].innerText   // год рождения</pre>
+<img src="images/screenshot_dom.png" width="600" alt="Скриншот DevTools">
+</body>
+</html>
